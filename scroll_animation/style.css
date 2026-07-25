@@ -1,0 +1,30 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+body {
+    /* Set a large height to allow scrolling. The higher the value, the slower the animation per scroll. */
+    height: 400vh;
+}
+
+.scroll-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000; /* Dark mode aesthetic */
+}
+
+canvas {
+    /* Ensure the canvas fills the viewport completely end-to-end */
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
