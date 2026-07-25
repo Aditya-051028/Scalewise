@@ -4,6 +4,10 @@ import ConsultationForm from './components/ConsultationForm';
 import Services from './components/Services';
 import Steps from './components/Steps';
 import WhyAgency from './components/WhyAgency';
+import CaseStudies from './components/CaseStudies';
+import Testimonials from './components/Testimonials';
+import FAQ from './components/FAQ';
+import FinalCTA from './components/FinalCTA';
 import ScrollAnimationCanvas from './components/ScrollAnimationCanvas';
 
 export default function App() {
@@ -26,6 +30,14 @@ export default function App() {
           <Steps />
           
           <WhyAgency />
+
+          <CaseStudies />
+
+          <Testimonials />
+
+          <FAQ />
+
+          <FinalCTA />
         </main>
       </div>
     </div>
